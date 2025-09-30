@@ -1,0 +1,127 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin_Page.Master.cs" Inherits="Tours.Admin_Page" %>
+
+<html>
+<head runat="server">
+    <title>Admin Home Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="keywords" content="Modern Responsive web template, Bootstrap Web Templates, Flat Web Templates, Andriod Compatible web template, 
+Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, SonyErricsson, Motorola web design">
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+ <!-- Bootstrap Core CSS -->
+<link href="css/admin_master_bootstrap.min.css" rel="stylesheet" type="text/css">
+<!-- Custom CSS -->
+<link href="css/admin_master_style.css" rel="stylesheet" type="text/css">
+<!-- Graph CSS -->
+<link href="css/Admin_master_lines.css" rel="stylesheet" type="text/css">
+<link href="css/admin_masterfont_awesome.css" rel="stylesheet"> 
+<!-- jQuery -->
+<script src="js/jquery.min.js"></script>
+<!----webfonts--->
+<link href="http://fonts.googleapis.com/css?family=Roboto:400,100,300,500,700,900" rel="stylesheet" type="text/css">
+<!---//webfonts--->  
+<!-- Nav CSS -->
+<link href="css/admin_master_custom.css" rel="stylesheet">
+<!-- Metis Menu Plugin JavaScript -->
+<!-- links for the icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<!-- links for the icons end -->
+<script src="js/metisMenu.min.js"></script>
+<script src="js/custom.js"></script>
+<!-- Graph JavaScript -->
+<script src="js/d3.v3.js"></script>
+<script src="js/rickshaw.js"></script>
+
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+</head>
+<body>
+    
+            <div id="wrapper">
+		<!-- Navigation -->
+		<nav class="top1 navbar navbar-default navbar-static-top" role="navigation" style="margin-bottom: 0">
+			<asp:Image ID="img1" runat="server" ImageUrl="~/Admin/images/bg1.png" Width="100%" />
+		</nav>
+
+        <nav>
+			<div class="navbar-default sidebar" role="navigation">
+                <div class="sidebar-nav navbar-collapse">
+                    <ul class="nav in" id="side-menu">
+                        <li>
+                            <a href="Admin_home.aspx"<i class="fa fa-home nav_icon" />     Home</a><br />
+                        </li>
+                        <li>
+                            <a href="Admin_category.aspx"<i class="fa fa-indent nav_icon" class="active" />     Category</a><br />
+                        </li>
+                        <li>
+                            <a href="Admin_packages.aspx"<i class="fa fa-box nav_icon" />     Packages</a><br />
+                        </li>
+
+                        <li>
+                            <a href="Admin_customer_profile.aspx"<i class="fa fa-users-cog nav_icon" />     Customers Profile</a><br />
+                        </li>
+                        <li>
+                            <a href="Admin_booked_tours.aspx"<i class="fa fa-ticket-alt nav_icon" />     Booked Tours</a><br />
+                        </li>
+                        <li>
+                            <a href="Admin_logout.aspx"<i class="fa fa-sign-out-alt nav_icon"></i>     Log-out</a><br />
+                        </li>
+                    </ul>
+                </div>
+                <!-- /.sidebar-collapse -->
+            </div>
+		</nav>
+        <div id="page-wrapper" style="min-height: 122px;">
+        <div class="graphs">
+     	<div class="col_3">
+        	<div class="col-md-3 widget widget1">
+        		
+               <%Response.Write(totalcustomer); %>
+        	
+            </div>
+             
+             <div class="col-md-3 widget widget1">
+        		<%Response.Write(pendingorder); %>
+        	</div>
+             
+             <div class="col-md-3 widget widget1">
+                
+                <% Response.Write(totaldestination); %>
+
+        	</div>
+             
+             <div class="col-md-3 widget widget1">
+        		<%Response.Write(completedtrips); %>
+        	</div>
+        	<div class="clearfix"> </div>
+      </div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+            </asp:ContentPlaceHolder>
+            
+            
+            
+            
+            
+            <br><div class="copy">
+            <p>Copyright © 2024 Modern. All Rights Reserved | Develop by Pro Tours </p>
+	    </div>
+		</div>
+       </div>
+      <!-- /#page-wrapper -->
+	</div>
+    <!-- /#wrapper -->
+    <!-- Bootstrap Core JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+
+    
+</body>
+</html>

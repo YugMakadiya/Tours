@@ -1,0 +1,69 @@
+data dictionary 
+
+-> master_login
+	1) master_id(PK)
+	2) username
+	3) password
+	4) role
+
+-> guide_info
+	1) guide_id(FK)
+	2) guide_name
+	3) guide_ph_no
+	4) guide_email
+	5) guide_age
+	6) guide_gender
+	
+	
+-> customer_info
+	1) customer_id(PK)
+	2) customer_name
+	3) customer_username
+	4) customer_password
+	5) customer_ph_no
+	6) customer_email
+	7) customer_age
+	8) customer_gender
+	
+-> category
+	1) category_id (PK)
+	2) category_name
+	3) category_image
+		
+-> package_info
+	1) category_id (FK)
+	2) package_id (PK)
+	3) package_name
+	4) package_starting_date
+	5) package_ending_date
+	6) package_days
+	7) package_nights
+	7) package_price
+	8) package_description
+	9) package_photo
+		
+-> customer_group_info
+	1) customer_group_id (PK)
+	2) Order_ID (FK)
+	2) customer_group_name
+	3) customer_group_ph_no
+	4) customer_group_email
+	5) customer_group_age
+	6) customer_group_gender 
+	
+-> order_master
+	1) order_master_id(PK)
+	2) customer_id(FK)
+	3) total_members
+	4) package_id(FK)
+	5) total_amount
+	6) ordered_date
+	7) special_note
+	
+-> Feedback
+	1) feedback_id
+	2) username
+	3) email
+	4) subject
+	5) message
+	6) feedback_date

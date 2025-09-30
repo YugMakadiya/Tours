@@ -1,0 +1,499 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0A5EE12E-F244-47AF-A305-4E7651E8E87D}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Tours</RootNamespace>
+    <AssemblyName>Tours</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44362</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\action_customer.aspx" />
+    <Content Include="Admin\addcategory.aspx" />
+    <Content Include="Admin\addpackage.aspx" />
+    <Content Include="Admin\Admin_booked_tours.aspx" />
+    <Content Include="Admin\Admin_category.aspx" />
+    <Content Include="Admin\Admin_customer_profile.aspx" />
+    <Content Include="Admin\Admin_guide_profile.aspx" />
+    <Content Include="Admin\Admin_home.aspx" />
+    <Content Include="Admin\Admin_Login.aspx" />
+    <Content Include="Admin\Admin_packagedaydetail.aspx" />
+    <Content Include="Admin\Admin_packages.aspx" />
+    <Content Include="Admin\blockedcustomer.aspx" />
+    <Content Include="Admin\bookedstatus.aspx" />
+    <Content Include="Admin\css\admin_masterfont_awesome.css" />
+    <Content Include="Admin\css\admin_master_bootstrap.min.css" />
+    <Content Include="Admin\css\admin_master_clndr.css" />
+    <Content Include="Admin\css\admin_master_custom.css" />
+    <Content Include="Admin\css\admin_master_jqvmap.css" />
+    <Content Include="Admin\css\Admin_master_lines.css" />
+    <Content Include="Admin\css\admin_master_style.css" />
+    <Content Include="Admin\css\style.css" />
+    <Content Include="Admin\deletedaydetail.aspx" />
+    <Content Include="Admin\deletedcategory.aspx" />
+    <Content Include="Admin\deletedpackages.aspx" />
+    <Content Include="Admin\editcategory.aspx" />
+    <Content Include="Admin\editpackage.aspx" />
+    <Content Include="Admin\editpackagedetail.aspx" />
+    <Content Include="Admin\images\admin.png" />
+    <Content Include="Admin\images\bg1.png" />
+    <Content Include="Admin\images\bgimage.png" />
+    <Content Include="Admin\images\malaysia.jpg" />
+    <Content Include="Admin\images\singapore.jpg" />
+    <Content Include="Admin\Admin_logout.aspx" />
+    <Content Include="Admin\Insertpackageday.aspx" />
+    <Content Include="Admin\managecategory.aspx" />
+    <Content Include="Admin\managepackage.aspx" />
+    <Content Include="App_Data\Main_Database.mdf" />
+    <Content Include="App_Data\Main_Database_log.ldf">
+      <DependentUpon>Main_Database.mdf</DependentUpon>
+    </Content>
+    <Content Include="Uploaded_Images\Category\africa.jpg" />
+    <Content Include="Uploaded_Images\Category\dubai.jpg" />
+    <Content Include="Uploaded_Images\Category\europe.jpg" />
+    <Content Include="Uploaded_Images\Category\indiatour.jpg" />
+    <Content Include="Uploaded_Images\Category\india_tour.jpg" />
+    <Content Include="Uploaded_Images\Category\japan.jpg" />
+    <Content Include="Uploaded_Images\Category\Singapore.jpg" />
+    <Content Include="Uploaded_Images\Category\usa.jpg" />
+    <Content Include="Uploaded_Images\Category\worldtour.jpg" />
+    <Content Include="Uploaded_Images\Packages\africa_Elegant.jpg" />
+    <Content Include="Uploaded_Images\Packages\africa_Elite.jpg" />
+    <Content Include="Uploaded_Images\Packages\africa_Exequisite.jpg" />
+    <Content Include="Uploaded_Images\Packages\america_Elegant.jpg" />
+    <Content Include="Uploaded_Images\Packages\america_Exequisite.jpg" />
+    <Content Include="Uploaded_Images\Packages\dubai_elegant.jpg" />
+    <Content Include="Uploaded_Images\Packages\dubai_elite.jpg" />
+    <Content Include="Uploaded_Images\Packages\dubai_Exequisite.jpg" />
+    <Content Include="Uploaded_Images\Packages\dubai_exquisite.jpg" />
+    <Content Include="Uploaded_Images\Packages\europe_Elegant.jpg" />
+    <Content Include="Uploaded_Images\Packages\europe_Elite.jpg" />
+    <Content Include="Uploaded_Images\Packages\europe_Exequisite.jpg" />
+    <Content Include="Uploaded_Images\Packages\indiatourpackage.jpg" />
+    <Content Include="Uploaded_Images\Packages\japan_Elite.jpg" />
+    <Content Include="Uploaded_Images\Packages\japan_Exequisite.jpg" />
+    <Content Include="Uploaded_Images\Packages\singapore_Elegant.jpg" />
+    <Content Include="Uploaded_Images\Packages\singapore_Elite.jpg" />
+    <Content Include="Uploaded_Images\Packages\singapore_Exequisite.jpg" />
+    <Content Include="Uploaded_Images\Packages\worldtourpackage.jpg" />
+    <Content Include="User\About.aspx" />
+    <Content Include="User\Booking.aspx" />
+    <Content Include="User\Contact.aspx" />
+    <Content Include="User\css\bootstrap %281%29.css" />
+    <Content Include="User\css\bootstrap.css" />
+    <Content Include="User\css\css_slider %281%29.css" />
+    <Content Include="User\css\css_slider.css" />
+    <Content Include="User\css\font-awesome %281%29.min.css" />
+    <Content Include="User\css\font-awesome.min.css" />
+    <Content Include="User\css\style.css" />
+    <Content Include="User\fonts\fontawesome-webfont %281%29.svg" />
+    <Content Include="User\fonts\fontawesome-webfont.svg" />
+    <Content Include="User\fonts\OpenSans %281%29.css" />
+    <Content Include="User\fonts\OpenSans.css" />
+    <Content Include="User\fonts\Raleway %281%29.css" />
+    <Content Include="User\fonts\Raleway.css" />
+    <Content Include="User\Groupcustomerdetail.aspx" />
+    <Content Include="User\Home.aspx" />
+    <Content Include="User\images\about.jpg" />
+    <Content Include="User\images\banner1.jpg" />
+    <Content Include="User\images\banner2.jpg" />
+    <Content Include="User\images\banner3.jpg" />
+    <Content Include="User\images\banner4.jpg" />
+    <Content Include="User\images\china.jpg" />
+    <Content Include="User\images\choose.jpg" />
+    <Content Include="User\images\indiatour.jpg" />
+    <Content Include="User\images\japan.jpg" />
+    <Content Include="User\images\malaysia.jpg" />
+    <Content Include="User\images\p2.jpg" />
+    <Content Include="User\images\p3.jpg" />
+    <Content Include="User\images\p4.jpg" />
+    <Content Include="User\images\singapore.jpg" />
+    <Content Include="User\images\te1.jpg" />
+    <Content Include="User\images\te2.jpg" />
+    <Content Include="User\images\te3.jpg" />
+    <Content Include="User\images\worldtour.jpg" />
+    <Content Include="User\Login.aspx" />
+    <Content Include="User\Category.aspx" />
+    <Content Include="User\Logout.aspx" />
+    <Content Include="User\Myorder.aspx" />
+    <Content Include="User\PackageDetail.aspx" />
+    <Content Include="User\Packages.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\action_customer.aspx.cs">
+      <DependentUpon>action_customer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\action_customer.aspx.designer.cs">
+      <DependentUpon>action_customer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\addcategory.aspx.cs">
+      <DependentUpon>addcategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\addcategory.aspx.designer.cs">
+      <DependentUpon>addcategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\addpackage.aspx.cs">
+      <DependentUpon>addpackage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\addpackage.aspx.designer.cs">
+      <DependentUpon>addpackage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_booked_tours.aspx.cs">
+      <DependentUpon>Admin_booked_tours.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_booked_tours.aspx.designer.cs">
+      <DependentUpon>Admin_booked_tours.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_category.aspx.cs">
+      <DependentUpon>Admin_category.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_category.aspx.designer.cs">
+      <DependentUpon>Admin_category.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_customer_profile.aspx.cs">
+      <DependentUpon>Admin_customer_profile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_customer_profile.aspx.designer.cs">
+      <DependentUpon>Admin_customer_profile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_guide_profile.aspx.cs">
+      <DependentUpon>Admin_guide_profile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_guide_profile.aspx.designer.cs">
+      <DependentUpon>Admin_guide_profile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_home.aspx.cs">
+      <DependentUpon>Admin_home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_home.aspx.designer.cs">
+      <DependentUpon>Admin_home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_Login.aspx.cs">
+      <DependentUpon>Admin_Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_Login.aspx.designer.cs">
+      <DependentUpon>Admin_Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_packagedaydetail.aspx.cs">
+      <DependentUpon>Admin_packagedaydetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_packagedaydetail.aspx.designer.cs">
+      <DependentUpon>Admin_packagedaydetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_packages.aspx.cs">
+      <DependentUpon>Admin_packages.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_packages.aspx.designer.cs">
+      <DependentUpon>Admin_packages.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_Page.Master.cs">
+      <DependentUpon>Admin_Page.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_Page.Master.designer.cs">
+      <DependentUpon>Admin_Page.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\blockedcustomer.aspx.cs">
+      <DependentUpon>blockedcustomer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\blockedcustomer.aspx.designer.cs">
+      <DependentUpon>blockedcustomer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\bookedstatus.aspx.cs">
+      <DependentUpon>bookedstatus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\bookedstatus.aspx.designer.cs">
+      <DependentUpon>bookedstatus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\deletedaydetail.aspx.cs">
+      <DependentUpon>deletedaydetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\deletedaydetail.aspx.designer.cs">
+      <DependentUpon>deletedaydetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\deletedcategory.aspx.cs">
+      <DependentUpon>deletedcategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\deletedcategory.aspx.designer.cs">
+      <DependentUpon>deletedcategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\deletedpackages.aspx.cs">
+      <DependentUpon>deletedpackages.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\deletedpackages.aspx.designer.cs">
+      <DependentUpon>deletedpackages.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\editcategory.aspx.cs">
+      <DependentUpon>editcategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\editcategory.aspx.designer.cs">
+      <DependentUpon>editcategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\editpackage.aspx.cs">
+      <DependentUpon>editpackage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\editpackage.aspx.designer.cs">
+      <DependentUpon>editpackage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_logout.aspx.cs">
+      <DependentUpon>Admin_logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_logout.aspx.designer.cs">
+      <DependentUpon>Admin_logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\editpackagedetail.aspx.cs">
+      <DependentUpon>editpackagedetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\editpackagedetail.aspx.designer.cs">
+      <DependentUpon>editpackagedetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Insertpackageday.aspx.cs">
+      <DependentUpon>Insertpackageday.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Insertpackageday.aspx.designer.cs">
+      <DependentUpon>Insertpackageday.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\managecategory.aspx.cs">
+      <DependentUpon>managecategory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\managecategory.aspx.designer.cs">
+      <DependentUpon>managecategory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\managepackage.aspx.cs">
+      <DependentUpon>managepackage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\managepackage.aspx.designer.cs">
+      <DependentUpon>managepackage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Databasestring.cs" />
+    <Compile Include="General.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="User\About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Booking.aspx.cs">
+      <DependentUpon>Booking.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Booking.aspx.designer.cs">
+      <DependentUpon>Booking.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Customer.Master.cs">
+      <DependentUpon>Customer.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Customer.Master.designer.cs">
+      <DependentUpon>Customer.Master</DependentUpon>
+    </Compile>
+    <Compile Include="User\Groupcustomerdetail.aspx.cs">
+      <DependentUpon>Groupcustomerdetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Groupcustomerdetail.aspx.designer.cs">
+      <DependentUpon>Groupcustomerdetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Category.aspx.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Category.aspx.designer.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Logout.aspx.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Logout.aspx.designer.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Myorder.aspx.cs">
+      <DependentUpon>Myorder.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Myorder.aspx.designer.cs">
+      <DependentUpon>Myorder.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\PackageDetail.aspx.cs">
+      <DependentUpon>PackageDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\PackageDetail.aspx.designer.cs">
+      <DependentUpon>PackageDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Packages.aspx.cs">
+      <DependentUpon>Packages.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Packages.aspx.designer.cs">
+      <DependentUpon>Packages.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\Admin_Page.Master" />
+    <None Include="packages.config" />
+    <Content Include="User\Customer.Master" />
+    <Content Include="User\fonts\FontAwesome %281%29.otf" />
+    <Content Include="User\fonts\fontawesome-webfont %281%29.eot" />
+    <Content Include="User\fonts\fontawesome-webfont %281%29.ttf" />
+    <Content Include="User\fonts\fontawesome-webfont %281%29.woff" />
+    <Content Include="User\fonts\fontawesome-webfont %281%29.woff2" />
+    <Content Include="User\fonts\fontawesome-webfont.eot" />
+    <Content Include="User\fonts\fontawesome-webfont.ttf" />
+    <Content Include="User\fonts\fontawesome-webfont.woff" />
+    <Content Include="User\fonts\fontawesome-webfont.woff2" />
+    <Content Include="User\fonts\FontAwesome.otf" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>51687</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44362/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
